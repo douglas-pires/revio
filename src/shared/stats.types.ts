@@ -1,8 +1,11 @@
+/** A two-week sprint, the shortest period the stats look back. */
+const SPRINT_DAYS = 14
+
 /** Whose work the stats cover: yours, the members' of the teams picked, or everyone's in a repository. */
 export type StatsScope = { kind: 'me' } | { kind: 'team'; teams: StatsTeam[] } | { kind: 'repo'; repo: string }
 
 /** How many days back the stats look. */
-export const STATS_PERIODS = [30, 90, 180] as const
+export const STATS_PERIODS = [SPRINT_DAYS, 30, 90, 180] as const
 export type StatsPeriod = (typeof STATS_PERIODS)[number]
 
 /** A team you are in, to pick for the stats. */
