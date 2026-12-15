@@ -15,6 +15,7 @@ import { type StatsState, useStats } from './use-stats.hook.ts'
 import { WeekBars } from './week-bars.component.tsx'
 
 const PERIODS = [
+  { value: '14', label: '14 days' },
   { value: '30', label: '30 days' },
   { value: '90', label: '90 days' },
   { value: '180', label: '180 days' },
